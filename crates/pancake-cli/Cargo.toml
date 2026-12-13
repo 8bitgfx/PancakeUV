@@ -1,0 +1,17 @@
+[package]
+name = "pancake-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "PancakeUV command-line unwrapper: flatten any 3D mesh into clean, upright, stacked UV sheets in ~200 ms."
+
+[[bin]]
+name = "pancake"
+path = "src/main.rs"
+
+[dependencies]
+pancake-core = { path = "../pancake-core" }
+rayon = "1.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

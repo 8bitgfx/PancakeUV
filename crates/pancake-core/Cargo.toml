@@ -1,0 +1,22 @@
+[package]
+name = "pancake-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Core Rust UV unwrapping engine: slit-first relaxation, parallel seam zipping, distortion-bounded SLIM, and atlas packing."
+
+[features]
+default = ["parallel"]
+parallel = ["dep:rayon"]
+
+[dependencies]
+rayon = { version = "1.10", optional = true }
+serde = { version = "1.0", features = ["derive"] }
+
+[dev-dependencies]
+criterion = { package = "codspeed-criterion-compat", version = "6.1" }
+
+[[bench]]
+name = "unwrap"
+harness = false

@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pancake-core",
+    "crates/pancake-cli",
+    "crates/pancake-wasm",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+repository = "https://github.com/8bitgfx/PancakeUV"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

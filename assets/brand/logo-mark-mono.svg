@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="PancakeUV">
+  <g id="icon" fill="currentColor">
+    <path d="M124 24 A100 100 0 1 0 124 224 L224 124 A100 100 0 0 0 124 24 Z"/>
+    <path d="M162 232 L232 162 V214 A18 18 0 0 1 214 232 Z"/>
+  </g>
+</svg>

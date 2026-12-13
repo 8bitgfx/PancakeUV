@@ -1,0 +1,24 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+*.pdb
+
+# Environment & secrets (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+secrets*
+
+# Local tooling / scratch
+.drip/
+.tmp*/
+*.npz
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
