@@ -88,19 +88,6 @@ For zero-copy DCC/engine bridges (Blender add-ons, Python, C++), `pancake` also 
 - **Slit-First Relaxation & SLIM** — Opens local distortion peaks with minimal darts instead of shattering meshes into hundreds of charts, while capping whole-mesh texel-density spread.
 - **Dead-Level Upright Packing** — Procrustes 3D-to-2D alignment keeps hero islands upright and level, packed by a parallel multi-start `u64` bitboard packer with guaranteed gutters.
 
----
-
-## Pipeline Overview
-
-```mermaid
-flowchart TD
-    A["Raw 3D Mesh"] --> B["Exact Symmetry & Instance Stacking"]
-    B --> C["Hard-Surface vs. Organic Classifier"]
-    C --> D["Slit-First Relaxation, SLIM & Parallel Seam Zipping"]
-    D --> E["Procrustes Upright Alignment"]
-    E --> F["Multi-Start u64 Bitboard Packer"]
-    F --> G["Strict-Interior Validation (0 Flips, 0 Overlap)"]
-```
 
 Read [ARCHITECTURE.md](ARCHITECTURE.md) for the crate layout and module-by-module guide.
 
