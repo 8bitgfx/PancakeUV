@@ -50,7 +50,7 @@ That's it. `pancake` reads an `.obj`, finds the seams itself and writes the mesh
 | `--no-stack` | Give every part its own UVs instead of stacking twins (for lightmap baking) |
 | `--panel-mode auto` | Shell handling: `auto` (default), `hard`, `soft` or `off` |
 
-Building a Blender add-on or engine bridge? `--atlas-in <file\|-> --atlas-out <file\|-\|fd:N>` switches to a little-endian binary IPC mode, so no `.obj` round trip.
+Building a Blender add-on or engine bridge? `--atlas-in <file|-> --atlas-out <file|-|fd:N>` switches to a little-endian binary IPC mode, so no `.obj` round trip.
 
 ## How it compares
 
@@ -87,7 +87,7 @@ Every PancakeUV result has zero flipped triangles and zero overlapping pixels, c
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/media/gallery-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/media/gallery-light.png">
-    <img alt="PancakeUV atlases for a vehicle, a mechanical creature, a character and a single-shell organic mesh" src="assets/media/gallery-light.png" width="960">
+    <img alt="PancakeUV atlases for a stylized character and a single welded organic shell" src="assets/media/gallery-light.png" width="720">
   </picture>
 </p>
 
