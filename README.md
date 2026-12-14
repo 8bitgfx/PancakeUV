@@ -27,9 +27,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/media/flatten-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="assets/media/flatten-light.gif">
-    <img alt="A Ferrari mesh unwrapped by xatlas into 306 islands with overlaps, then by PancakeUV into 27 clean upright islands in 223 ms" src="assets/media/flatten-light.gif" width="820">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/media/unwrap-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/media/unwrap-light.gif">
+    <img alt="A Ferrari mesh unwrapped by xatlas into 306 islands with overlaps, then by PancakeUV into 27 clean upright islands in 223 ms" src="assets/media/unwrap-light.gif" width="820">
   </picture>
 </p>
 
