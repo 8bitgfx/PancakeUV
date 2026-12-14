@@ -27,9 +27,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/media/hero-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="assets/media/hero-light.gif">
-    <img alt="A Ferrari mesh unwrapped by xatlas into 306 islands with overlaps, then by PancakeUV into 27 clean upright islands in 223 ms" src="assets/media/hero-light.gif" width="820">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/media/flatten-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/media/flatten-light.gif">
+    <img alt="A Ferrari mesh unwrapped by xatlas into 306 islands with overlaps, then by PancakeUV into 27 clean upright islands in 223 ms" src="assets/media/flatten-light.gif" width="820">
   </picture>
 </p>
 
@@ -85,9 +85,9 @@ Every PancakeUV result has zero flipped triangles and zero overlapping pixels, c
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/media/gallery-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/media/gallery-light.png">
-    <img alt="PancakeUV atlases for a stylized character and a single welded organic shell" src="assets/media/gallery-light.png" width="720">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/media/islands-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/media/islands-light.png">
+    <img alt="PancakeUV atlases for a stylized character and a single welded organic shell" src="assets/media/islands-light.png" width="720">
   </picture>
 </p>
 
