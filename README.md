@@ -26,7 +26,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/media/hero-flatten.gif" alt="PancakeUV flattening a Ferrari mesh from 306 shredded islands into 27 clean upright islands in 223 ms" width="880">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/media/hero-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/media/hero-light.gif">
+    <img alt="A Ferrari mesh unwrapped by xatlas into 306 islands with overlaps, then by PancakeUV into 27 clean upright islands in 223 ms" src="assets/media/hero-light.gif" width="820">
+  </picture>
 </p>
 
 ## Quick start
@@ -86,17 +90,6 @@ Every PancakeUV result has zero flipped triangles and zero overlapping pixels, c
     <img alt="PancakeUV atlases for a vehicle, a mechanical creature, a character and a single-shell organic mesh" src="assets/media/gallery-light.png" width="960">
   </picture>
 </p>
-
-```mermaid
-flowchart TD
-    A[".obj mesh"] --> B["Stack mirrored and repeated parts"]
-    B --> C["Route shells: hard-surface or organic"]
-    C --> D["Slit-first relax + SLIM"]
-    D --> E["Turn islands upright"]
-    E --> F["Pack with exact gutters"]
-    F --> G["Raster check: 0 flips, 0 overlap"]
-    G --> H["UV atlas + JSON receipt"]
-```
 
 **Symmetry and instance stacking.** Mirrored and repeated parts are matched by mesh isomorphism and stacked onto identical UV footprints, so you paint a wheel once.
 
